@@ -4,7 +4,7 @@ title: Robust Text-to-SQL
 description: How do LLMs cope with messy databases ?
 img: assets/img/projects/robust/results.png
 importance: 2
-category: fun
+category: LLMs
 # related_publications: true
 ---
 
