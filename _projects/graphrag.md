@@ -4,7 +4,7 @@ title: Graph-RAG for Scientific Q&A
 description: What if retrieval followed citations instead of just embeddings ?
 img: assets/img/projects/graphRAG/graph.png
 importance: 1
-category: fun
+category: LLMs
 # related_publications: true
 ---
 
