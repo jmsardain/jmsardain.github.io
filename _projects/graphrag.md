@@ -3,7 +3,7 @@ layout: page
 title: Graph-RAG for Scientific Q&A
 description: What if retrieval followed citations instead of just embeddings ?
 img: assets/img/projects/graphRAG/graph.png
-importance: 2
+importance: 1
 category: fun
 # related_publications: true
 ---

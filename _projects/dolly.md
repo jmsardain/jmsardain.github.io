@@ -4,7 +4,7 @@ title: Fine-Tuning vs RAG with Mistral-7B
 description: Should you fine-tune, retrieve, or both ?
 img: assets/img/projects/dolly/results.png
 importance: 3
-category: fun
+category: LLMs
 # related_publications: true
 ---
 

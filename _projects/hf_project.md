@@ -3,8 +3,8 @@ layout: page
 title: Hugging Face Agent Course
 description: This is my official first look at agents !
 img: assets/img/projects/HFCertificate/HFIntro.png
-importance: 1
-category: work
+importance: 4
+category: course
 # related_publications: true
 ---
 
