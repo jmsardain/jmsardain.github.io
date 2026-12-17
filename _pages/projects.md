@@ -5,7 +5,8 @@ permalink: /projects/
 description: Here are some projects that take my time when I am not working/physics-ing !
 nav: true
 nav_order: 3
-display_categories: [LLMs, course, work, fun]
+# display_categories: [LLMs, course, work, fun]
+display_categories: [LLMs, course]
 horizontal: false
 ---
 
