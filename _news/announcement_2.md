@@ -1,7 +1,7 @@
 ---
 layout: post
 date: 2024-07-29
-inline: true
+inline: false
 related_posts: false
 ---
 
